@@ -6,9 +6,13 @@ Welcome to the FTC-2023-2024 wiki!
 - Explain the Current Design of this year's FTC program
 - Explain how to use programming tools for new members
 
-## Getting Started?
+# Getting Started?
 
-### Setting up the tools
+### Setting Up Tools
+- First, [install android studio](https://github.com/FRC323/FTC-2023-2024/wiki/installing-android-studio)
+- Next, [install git](https://github.com/FRC323/FTC-2023-2024/wiki/installing-git)
+- Connect a Github account to the organization for write access. [Using Github](https://github.com/FRC323/FTC-2023-2024/wiki/using-github)
+- Finally, Clone this repo and open it in Android Studio
 
 
 ### Getting Started with FTC Programming
@@ -28,10 +32,12 @@ Also read, [Using Git in Android Studio](https://github.com/FRC323/FTC-2023-2024
 
 ---
 
-## Guides
+# Guides
 
 ### Setting up Tools
 - [Android Studio](https://github.com/FRC323/FTC-2023-2024/wiki/installing-android-studio)
+- [Git](https://github.com/FRC323/FTC-2023-2024/wiki/installing-git)
+- [Github](https://github.com/FRC323/FTC-2023-2024/wiki/connecting-to-github)
 - [Cloning Project Repo](https://github.com/FRC323/FTC-2023-2024/wiki/cloning-this-repo)
 - [Creating New FTC Project](https://github.com/FRC323/FTC-2023-2024/wiki/create-new-project)
 - [Installing FTCLib](https://github.com/FRC323/FTC-2023-2024/wiki/installing-ftclib)
@@ -48,4 +54,4 @@ Also read, [Using Git in Android Studio](https://github.com/FRC323/FTC-2023-2024
 ### Common Programming Problems
 
 
-## External Resources
+# External Resources
